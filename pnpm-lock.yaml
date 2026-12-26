@@ -24,8 +24,8 @@ importers:
         specifier: ^4.17.22
         version: 4.18.1
       nodemailer:
-        specifier: ^10.0.0
-        version: 10.0.15
+        specifier: ^11.0.0
+        version: 11.4.0
       type-fest:
         specifier: ^5.3.1
         version: 5.8.0
@@ -3917,6 +3917,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -4756,6 +4757,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4992,8 +4994,8 @@ packages:
     resolution: {integrity: sha512-wRNIrw4DmVLKQlbgOMdkMx27Wrpzes2hh5Jtbi2bjPd+4wJstWIqP5A+lscnqbm0xxmT5Bpg8Lec5ItEBwx6BQ==}
     engines: {node: '>=18'}
 
-  nodemailer@10.0.15:
-    resolution: {integrity: sha512-EUqp5PhtcsYXs9Fq/lS7s/8zlTrnBqmzZWzFFROrNikMiz+om/YRKMwqN907t+0A1KKyT8jd39CBUbFZmaZmcA==}
+  nodemailer@11.4.0:
+    resolution: {integrity: sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==}
     engines: {node: '>=20.0.0'}
 
   nodemailer@9.0.3:
@@ -12991,7 +12993,7 @@ snapshots:
 
   node-releases@2.0.51: {}
 
-  nodemailer@10.0.15: {}
+  nodemailer@11.4.0: {}
 
   nodemailer@9.0.3: {}
 
